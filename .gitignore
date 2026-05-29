@@ -1,0 +1,24 @@
+# Ignore Ozone experiment artifacts and local inputs
+*.jdebug
+*.jdebug.user
+*.log
+*.csv
+*.png
+*.elf
+*.bin
+*.hex
+*.srec
+*.mot
+
+# Keep docs local unless intentionally added later
+docs/
+
+# Go build outputs
+/ozone-cli
+/bin/
+/dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
